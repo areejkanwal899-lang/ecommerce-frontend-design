@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product Details — Brand</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="details">
+<div class="topbar"></div>
+<header class="header"><div class="container header-row">
+  <a class="logo" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><img src="images/uploads/brand-logo.png" alt="Brand" style="height:32px;vertical-align:middle"></a>
+  <form class="search" onsubmit="event.preventDefault()"><input placeholder="Search"><select><option>All category</option></select><button>Search</button></form>
+  <div class="header-icons">
+      <a href="login.html" class="icon" id="profileIcon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span id="profileLabel">Sign in</span></a>
+      <a href="login.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Message</a>
+      <a href="login.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20.84 4.6a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.07a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.85a5.5 5.5 0 0 0 0-7.78z"/></svg>Orders</a>
+      <a href="cart.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>My cart<span data-cart-count></span></a>
+    </div>
+  </div>
+</header>
+<nav class="nav"><div class="container nav-row">
+  <span class="all">☰ All category</span>
+  <a>Hot offers</a><a>Gift boxes</a><a>Projects</a><a>Menu item</a><a>Help ▾</a>
+  <div class="right"><a>English, USD ▾</a><a>Ship to 🇩🇪 ▾</a></div>
+</div></nav>
+
+<main class="container">
+  <div class="breadcrumb">Home <span>›</span> Clothings <span>›</span> Men's wear <span>›</span> Summer clothing</div>
+
+  <section class="details-wrap">
+    <div class="gallery">
+      <div class="main" id="dMainImg"></div>
+      <div class="thumbs" id="dThumbs"></div>
+      </div>
+    <div class="info">
+      <div class="stock">✓ In stock</div>
+      <h1 id="dName"></h1>
+      <div class="rating-line">
+        <span><span class="stars">★★★★</span>☆ 9.3</span>
+        <span>• 💬 32 reviews</span>
+        <span>• 👍 154 sold</span>
+      </div>
+      <div class="price-tiers">
+        <div class="tier"><b>$98.00</b>50-100 pcs</div>
+        <div class="tier"><b style="color:#1c1c1c">$90.00</b>100-700 pcs</div>
+        <div class="tier"><b style="color:#1c1c1c">$78.00</b>700+ pcs</div>
+      </div>
+      <table class="spec-table">
+        <tr><td>Price:</td><td>Negotiable</td></tr>
+        <tr><td>Type:</td><td>Classic shoes</td></tr>
+        <tr><td>Material:</td><td>Plastic material</td></tr>
+        <tr><td>Design:</td><td>Modern nice</td></tr>
+        <tr><td>Customization:</td><td>Customized logo and design custom packages</td></tr>
+        <tr><td>Protection:</td><td>Refund Policy</td></tr>
+        <tr><td>Warranty:</td><td>2 years full warranty</td></tr>
+      </table>
+    </div>
+    <div class="supplier-card">
+      <div class="top"><div class="avatar">R</div><div><h4>Supplier</h4><h3>Guanjoi Trading LLC</h3></div></div>
+      <ul>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">🇩🇪 Germany, Berlin</a></li>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">✓ Verified Seller</a></li>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">🌐 Worldwide shipping</a></li>
+      </ul>
+      <div class="actions">
+        <button class="btn-primary" id="dAddBtn" style="border:none;cursor:pointer">🛒 Add to cart</button><div style="margin:8px 0;display:flex;align-items:center;gap:8px;font-size:14px">Qty: <input id="dQty" type="number" value="1" min="1" max="99" style="width:60px;padding:6px;border:1px solid #d1d5db;border-radius:4px"></div>
+        <a class="btn-outline">Seller's profile</a>
+      </div>
+      <a class="save-later">♡ Save for later</a>
+    </div>
+  </section>
+
+  <!-- TABS -->
+  <section class="details-tabs">
+    <div class="tab-content">
+      <div class="tab-head">
+        <a class="active">Description</a><a>Reviews</a><a>Shipping</a><a>About seller</a>
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      <table class="spec-table-2">
+        <tr><td>Model</td><td>#8786867</td></tr>
+        <tr><td>Style</td><td>Classic style</td></tr>
+        <tr><td>Certificate</td><td>ISO-898921212</td></tr>
+        <tr><td>Size</td><td>34mm x 450mm x 19mm</td></tr>
+        <tr><td>Memory</td><td>36GB RAM</td></tr>
+      </table>
+      <ul class="feature-list">
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Some great feature name here</a></li>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Lorem ipsum dolor sit amet, consectetur</a></li>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Duis aute irure dolor in reprehenderit</a></li>
+        <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Some great feature name here</a></li>
+      </ul>
+    </div>
+    <div class="you-may">
+      <h4>You may like</h4><div id="youMay"></div></div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="related">
+    <h3>Related products</h3>
+    <div class="related-grid" id="relatedGrid"></div>
+    </section>
+
+  <div class="discount-bar">
+    <div>
+      <h3>Super discount on more than 100 USD</h3>
+      <p>Have you ever finally just write dummy info</p>
+    </div>
+    <a class="btn-orange">Shop now</a>
+  </div>
+</main>
+
+<footer style="margin-top:24px"><div class="container footer-grid">
+  <div class="footer-about"><a class="logo" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><img src="images/uploads/brand-logo.png" alt="Brand" style="height:32px;vertical-align:middle"></a><p>Best information about the company gies here but now lorem ipsum is</p><div class="socials"><a>f</a><a>t</a><a>in</a><a>ig</a><a>yt</a></div></div>
+  <div><h5>About</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">About Us</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Find store</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Categories</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Blogs</a></li></ul></div>
+  <div><h5>Partnership</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">About Us</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Find store</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Categories</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Blogs</a></li></ul></div>
+  <div><h5>Information</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Help Center</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Money Refund</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Shipping</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Contact us</a></li></ul></div>
+  <div><h5>For users</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Login</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Register</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Settings</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">My Orders</a></li></ul></div>
+  <div><h5>Get app</h5><a class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"></a><a class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"></a></div>
+</div><div class="container copyright"><span>© 2023 Ecommerce.</span><span>🇺🇸 English ▾</span></div></footer>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/render.js"></script>
+<script src="js/auth.js"></script>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Brand — Ecommerce Home</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+<div class="topbar"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-row">
+    <a class="logo" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><img src="images/uploads/brand-logo.png" alt="Brand" style="height:32px;vertical-align:middle"></a>
+    <form class="search" onsubmit="event.preventDefault()">
+      <input type="text" placeholder="Search" />
+      <select><option>All category</option><option>Electronics</option><option>Clothing</option></select>
+      <button type="submit">Search</button>
+    </form>
+    <div class="header-icons">
+      <a href="login.html" class="icon" id="profileIcon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span id="profileLabel">Sign in</span></a>
+      <a href="login.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Message</a>
+      <a href="login.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20.84 4.6a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.07a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.85a5.5 5.5 0 0 0 0-7.78z"/></svg>Orders</a>
+      <a href="cart.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>My cart<span data-cart-count></span></a>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container nav-row">
+    <span class="all">☰ All category</span>
+    <a href="index.html">Home</a><a href="product-listing.html">Products</a><a href="product-listing-grid.html">Grid View</a><a href="cart.html">Cart</a><a href="product-listing.html">Hot offers</a><a href="product-listing.html">Help ▾</a>
+    <div class="right">
+      <a href="product-listing.html">English, USD ▾</a>
+      <a href="product-listing.html">Ship to 🇩🇪 ▾</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero-wrap">
+    <ul class="cat-list">
+      <li class="active"><a href="product-listing.html?cat=Automobiles" style="color:inherit;text-decoration:none;display:block">Automobiles</a></li>
+      <li><a href="product-listing.html?cat=Clothing" style="color:inherit;text-decoration:none;display:block">Clothes and wear</a></li>
+      <li><a href="product-listing.html?cat=Home & Outdoor" style="color:inherit;text-decoration:none;display:block">Home interiors</a></li>
+      <li><a href="product-listing.html?cat=Computers" style="color:inherit;text-decoration:none;display:block">Computer and tech</a></li>
+      <li><a href="product-listing.html?cat=Tools" style="color:inherit;text-decoration:none;display:block">Tools, equipments</a></li>
+      <li><a href="product-listing.html?cat=Sports" style="color:inherit;text-decoration:none;display:block">Sports and outdoor</a></li>
+      <li><a href="product-listing.html?cat=Pets" style="color:inherit;text-decoration:none;display:block">Animal and pets</a></li>
+      <li><a href="product-listing.html?cat=Machinery" style="color:inherit;text-decoration:none;display:block">Machinery tools</a></li>
+      <li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">More category</a></li>
+    </ul>
+    <div class="hero-banner" style="background-image:url('images/uploads/hero-banner.png');background-size:cover;background-position:right center;">
+      <div>
+        <h3>Latest trending</h3>
+        <h1>Electronic items</h1>
+        <a class="btn" href="product-listing.html">Learn more</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="user-card">
+        <div class="row"><div class="avatar">👤</div><div>Hi, user<br/><span style="color:#8b96a5">let's get started</span></div></div>
+        <a class="btn-blue" href="product-listing.html">Join now</a>
+        <a class="btn-light" href="product-listing.html">Log in</a>
+      </div>
+      <div class="promo-orange">Get US $10 off<br/>with a new<br/>supplier</div>
+      <div class="promo-teal">Send quotes with<br/>supplier<br/>preferences</div>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section class="section deals">
+    <div class="left">
+      <h3>Deals and offers</h3>
+      <p>Hygiene equipments</p>
+      <div class="timer">
+        <div class="box">04<span>Days</span></div>
+        <div class="box">13<span>Hour</span></div>
+        <div class="box">34<span>Min</span></div>
+        <div class="box">56<span>Sec</span></div>
+      </div>
+    </div>
+    <div id="dealsStrip" style="display:contents"></div></section>
+
+  <!-- HOME & OUTDOOR -->
+  <section class="section cat-row">
+    <div class="cat-promo home">
+      <h3>Home and<br/>outdoor</h3>
+      <a class="src-btn" href="product-listing.html">Source now</a>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-tile"><div class="meta"><h4>Soft chairs</h4><p>From<br/>USD 19</p></div><img src="images/uploads/chair.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Sofa &amp; chair</h4><p>From<br/>USD 19</p></div><img src="images/uploads/magazine-holder.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Kitchen dishes</h4><p>From<br/>USD 19</p></div><img src="images/uploads/clay-pot.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Smart watches</h4><p>From<br/>USD 19</p></div><img src="images/uploads/smartwatch.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Kitchen mixer</h4><p>From<br/>USD 100</p></div><img src="images/uploads/plant.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Blenders</h4><p>From<br/>USD 39</p></div><img src="images/uploads/tablet.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Home appliance</h4><p>From<br/>USD 19</p></div><img src="images/uploads/laptop.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Coffee maker</h4><p>From<br/>USD 10</p></div><img src="images/uploads/phone.png"></div>
+    </div>
+  </section>
+
+  <!-- CONSUMER ELECTRONICS -->
+  <section class="section cat-row">
+    <div class="cat-promo elec">
+      <h3>Consumer electronics<br/>and gadgets</h3>
+      <a class="src-btn" href="product-listing.html">Source now</a>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-tile"><div class="meta"><h4>Smart watches</h4><p>From<br/>USD 19</p></div><img src="images/uploads/smartwatch.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Cameras</h4><p>From<br/>USD 89</p></div><img src="images/uploads/camera.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Headphones</h4><p>From<br/>USD 10</p></div><img src="images/uploads/hero-banner.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Tablets</h4><p>From<br/>USD 90</p></div><img src="images/uploads/tablet.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Gaming set</h4><p>From<br/>USD 35</p></div><img src="images/uploads/laptop.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Laptops &amp; PC</h4><p>From<br/>USD 340</p></div><img src="images/uploads/laptop.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Smartphones</h4><p>From<br/>USD 19</p></div><img src="images/uploads/phone.png"></div>
+      <div class="cat-tile"><div class="meta"><h4>Electric kettle</h4><p>From<br/>USD 240</p></div><img src="images/uploads/clay-pot.png"></div>
+    </div>
+  </section>
+
+  <!-- INQUIRY -->
+  <section class="quote">
+    <div class="left">
+      <h2>An easy way to send requests to all suppliers</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+    </div>
+    <div class="form">
+      <h4>Send quote to suppliers</h4>
+      <input placeholder="What item you need?" />
+      <textarea placeholder="Type more details"></textarea>
+      <div class="qty"><input placeholder="Quantity"/><select><option>Pcs</option></select></div>
+      <button>Send inquiry</button>
+    </div>
+  </section>
+
+  <!-- RECOMMENDED -->
+  <h2 class="section-title">Recommended items</h2>
+  <div class="products-grid" id="recommendedGrid"></div>
+  <!-- SERVICES -->
+  <h2 class="section-title">Our extra services</h2>
+  <div class="services">
+    <div class="service">
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="body">Source from<br/>Industry Hubs<div class="icon">🔍</div></div>
+    </div>
+    <div class="service">
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="body">Customize Your<br/>Products<div class="icon">🛍️</div></div>
+    </div>
+    <div class="service">
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="body">Fast, reliable shipping<br/>by ocean or air<div class="icon">✈️</div></div>
+    </div>
+    <div class="service">
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="body">Product monitoring<br/>and inspection<div class="icon">🌐</div></div>
+    </div>
+  </div>
+
+  <!-- SUPPLIERS -->
+  <h2 class="section-title">Suppliers by region</h2>
+  <div class="regions">
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/ae.png"><div><div class="name">Arabic Emirates</div><div class="url">shopname.ae</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/au.png"><div><div class="name">Australia</div><div class="url">shopname.au</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/us.png"><div><div class="name">United States</div><div class="url">shopname.us</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/ru.png"><div><div class="name">Russia</div><div class="url">shopname.ru</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/it.png"><div><div class="name">Italy</div><div class="url">shopname.it</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/dk.png"><div><div class="name">Denmark</div><div class="url">denmark.com.dk</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/fr.png"><div><div class="name">France</div><div class="url">shopname.com.fr</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/ae.png"><div><div class="name">Arabic Emirates</div><div class="url">shopname.ae</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/cn.png"><div><div class="name">China</div><div class="url">shopname.cn</div></div></div>
+    <div class="region"><img class="flag" src="https://flagcdn.com/w40/gb.png"><div><div class="name">Great Britain</div><div class="url">shopname.co.uk</div></div></div>
+  </div>
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <h3>Subscribe on our newsletter</h3>
+  <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+  <form onsubmit="event.preventDefault()"><input type="email" placeholder="Email"><button>Subscribe</button></form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a class="logo" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><img src="images/uploads/brand-logo.png" alt="Brand" style="height:32px;vertical-align:middle"></a>
+      <p>Best information about the company gies here but now lorem ipsum is</p>
+      <div class="socials"><a>f</a><a>t</a><a>in</a><a>ig</a><a>yt</a></div>
+    </div>
+    <div><h5>About</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">About Us</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Find store</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Categories</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Blogs</a></li></ul></div>
+    <div><h5>Partnership</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">About Us</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Find store</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Categories</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Blogs</a></li></ul></div>
+    <div><h5>Information</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Help Center</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Money Refund</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Shipping</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Contact us</a></li></ul></div>
+    <div><h5>For users</h5><ul><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Login</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Register</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">Settings</a></li><li><a href="product-listing.html" style="color:inherit;text-decoration:none;display:block">My Orders</a></li></ul></div>
+    <div>
+      <h5>Get app</h5>
+      <a class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App store"></a>
+      <a class="app-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google play"></a>
+    </div>
+  </div>
+  <div class="container copyright">
+    <span>© 2023 Ecommerce.</span>
+    <span>🇺🇸 English ▾</span>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/render.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

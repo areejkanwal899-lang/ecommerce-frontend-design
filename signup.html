@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Create account — Brand</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="auth">
+<div class="topbar"></div>
+
+<header class="header">
+  <div class="container header-row">
+    <a class="logo" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><img src="images/uploads/brand-logo.png" alt="Brand" style="height:32px;vertical-align:middle"></a>
+    <form class="search" onsubmit="event.preventDefault()">
+      <input type="text" placeholder="Search" />
+      <select><option>All category</option></select>
+      <button type="submit">Search</button>
+    </form>
+    <div class="header-icons">
+      <a href="login.html" class="icon" id="profileIcon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span id="profileLabel">Sign in</span></a>
+      <a href="cart.html" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>My cart<span data-cart-count></span></a>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="container nav-row">
+    <span class="all">☰ All category</span>
+    <a href="index.html">Home</a><a href="product-listing.html">Products</a><a href="product-listing-grid.html">Grid View</a><a href="cart.html">Cart</a>
+  </div>
+</nav>
+
+<main class="container auth-wrap">
+  <div class="auth-card">
+    <h2>Create your account</h2>
+    <p class="muted">Join Brand to shop the best deals.</p>
+    <form id="signupForm" class="auth-form">
+      <label>Full name <input type="text" name="name" required /></label>
+      <label>Email <input type="email" name="email" required /></label>
+      <label>Password <input type="password" name="password" required minlength="6" /></label>
+      <label>Confirm password <input type="password" name="confirm" required minlength="6" /></label>
+      <button type="submit" class="btn-primary">Create account</button>
+      <p class="auth-msg" id="msg"></p>
+    </form>
+    <p class="auth-foot">Already have an account? <a href="login.html">Sign in</a></p>
+  </div>
+</main>
+
+<footer class="footer"><div class="container">© Brand 2025</div></footer>
+<script>
+document.getElementById('signupForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const fd = new FormData(this);
+  const name=fd.get('name'), email=fd.get('email'), pw=fd.get('password'), cf=fd.get('confirm');
+  const msg = document.getElementById('msg');
+  if(pw!==cf){ msg.textContent='Passwords do not match'; msg.className='auth-msg err'; return; }
+  const users = JSON.parse(localStorage.getItem('users')||'[]');
+  if(users.some(u=>u.email===email)){ msg.textContent='Email already registered'; msg.className='auth-msg err'; return; }
+  users.push({name,email,password:pw});
+  localStorage.setItem('users', JSON.stringify(users));
+  localStorage.setItem('currentUser', JSON.stringify({name,email}));
+  msg.textContent='Account created! Redirecting...'; msg.className='auth-msg ok';
+  setTimeout(()=>location.href='index.html', 700);
+});
+</script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/render.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
